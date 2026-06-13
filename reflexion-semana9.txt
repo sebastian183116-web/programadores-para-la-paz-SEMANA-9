@@ -1,0 +1,9 @@
+Reflexión - Semana 9
+
+Las plataformas tecnológicas que utilizan las comunidades cumplen un papel fundamental en la vida cotidiana de las personas. Cuando una comunidad depende de una aplicación para acceder a servicios, comunicarse o gestionar recursos, la estabilidad del servidor deja de ser un asunto técnico y se convierte en una responsabilidad social.
+
+Un servidor inestable puede interrumpir el acceso a información crítica en momentos en que más se necesita. Esto puede afectar especialmente a comunidades vulnerables que no tienen alternativas fáciles para obtener esos servicios por otros medios.
+
+La seguridad también es un aspecto esencial. Un servidor mal protegido puede exponer datos personales de los usuarios, lo que genera desconfianza y puede causar daños reales a las personas. Mantener buenas prácticas de seguridad, como el uso de logs, el monitoreo constante y el control de accesos, protege tanto a los usuarios como a la organización que ofrece el servicio.
+
+Desde lo aprendido esta semana, comprender cómo funciona un servidor, cómo escucha en un puerto y cómo registra su actividad, permite tomar decisiones más conscientes al momento de desarrollar y mantener aplicaciones. Construir con responsabilidad técnica es también construir con responsabilidad hacia las personas que confían en esas plataformas.

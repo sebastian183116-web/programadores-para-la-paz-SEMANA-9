@@ -1,0 +1,19 @@
+Ejecución del servidor - Semana 9
+
+1. Qué ocurre cuando ejecutas "node server.js":
+Node.js carga el archivo server.js, inicializa la aplicación Express y pone en marcha el proceso del servidor. El programa queda en ejecución continua en la terminal, a la espera de recibir solicitudes HTTP entrantes.
+
+2. Qué mensaje aparece en la terminal:
+Al ejecutar el servidor aparece el siguiente mensaje en la terminal:
+"Servidor ejecutándose en puerto 3000"
+Este mensaje es generado por el callback dentro de app.listen(), que se activa en el momento en que el servidor queda listo para recibir conexiones.
+
+3. Qué sucede cuando visitas la ruta /estado:
+Al acceder a http://localhost:3000/estado, el servidor responde con un objeto JSON con la siguiente estructura:
+
+{
+  "estado": "Servidor funcionando",
+  "servicio": "API comunitaria"
+}
+
+El navegador muestra ese JSON directamente. Esto confirma que la ruta GET /estado está correctamente definida y que el servidor procesa y responde las solicitudes de forma exitosa.

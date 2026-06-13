@@ -1,0 +1,16 @@
+Componentes de un entorno servidor - Semana 9
+
+1. Sistema operativo:
+Es la base sobre la que corre todo el entorno. Administra los recursos del hardware como memoria, procesador y almacenamiento, y permite que los programas se ejecuten. En servidores es común encontrar sistemas como Linux o Windows Server.
+
+2. Node.js:
+Es el entorno de ejecución que permite correr código JavaScript fuera del navegador, directamente en el servidor. Gestiona las peticiones de forma asíncrona y no bloqueante, lo que lo hace eficiente para aplicaciones web y APIs.
+
+3. Aplicación server.js:
+Es el archivo principal de la aplicación. Contiene la lógica del servidor: define las rutas disponibles, indica cómo responder a cada solicitud y en qué puerto debe escuchar. Es el punto de entrada que Node.js ejecuta para poner en marcha el servicio.
+
+4. Puerto:
+Es un canal numérico a través del cual el servidor recibe y distingue las conexiones entrantes. En este proyecto se usa el puerto 3000. Permite que el sistema operativo dirija las solicitudes al proceso correcto cuando llegan varias conexiones simultáneas.
+
+5. Logs:
+Son registros que documentan la actividad del servidor: solicitudes recibidas, respuestas enviadas, errores producidos y eventos del sistema. Son fundamentales para monitorear el estado del servidor, detectar problemas y realizar diagnósticos cuando algo falla.
